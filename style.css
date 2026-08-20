@@ -5,6 +5,8 @@
   --ink-soft:#585950;
   --moss:#5E6B4E;
   --moss-deep:#2C3325;
+  --filer-blue:#73B6C3;
+  --filer-blue-deep:#4A757D;
   --walnut:#7B5E44;
   --line:#C9C2AE;
   --serif:"Shippori Mincho",serif;
@@ -41,13 +43,13 @@ header{
 .mark img{width:100%;height:auto}
 nav{display:flex;gap:26px;font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft)}
 nav a{text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent;transition:border-color .25s,color .25s}
-nav a:hover,nav a:focus-visible{color:var(--ink);border-color:var(--walnut)}
+nav a:hover,nav a:focus-visible{color:var(--filer-blue);border-color:var(--filer-blue)}
 .bar .book{
   font-size:12.5px;letter-spacing:.14em;text-decoration:none;
   border:1px solid var(--ink);padding:9px 20px;border-radius:999px;
   transition:background .28s,color .28s;white-space:nowrap;
 }
-.bar .book:hover,.bar .book:focus-visible{background:var(--ink);color:var(--paper)}
+.bar .book:hover,.bar .book:focus-visible{background:var(--filer-blue);color:var(--paper)}
 @media(max-width:860px){nav{display:none}}
 
 /* ---------- shared ---------- */
@@ -122,10 +124,10 @@ h2{
 .ph.sq{aspect-ratio:1/1}
 
 /* ---------- signature: 髪質改善 ---------- */
-.kami{background:var(--moss-deep);color:var(--paper)}
-.kami .eyebrow{color:#B9AE8E}
-.kami .eyebrow::before{background:#B9AE8E}
-.kami .lead{color:#C6C7BB}
+.kami{background:var(--filer-blue-deep);color:#F2F1EB}
+.kami .eyebrow{color:#D5CFC0}
+.kami .eyebrow::before{background:#D5CFC0}
+.kami .lead{color:#DDDED6}
 .strandBox{margin:clamp(40px,7vw,66px) 0 0}
 .strandBox svg{width:100%;height:auto;display:block;overflow:visible}
 .strandBox path{
@@ -134,17 +136,17 @@ h2{
 }
 .strandLabels{
   display:flex;justify-content:space-between;
-  font-size:11px;letter-spacing:.22em;color:#9DA396;margin-top:6px;
+  font-size:11px;letter-spacing:.22em;color:#C4C7BF;margin-top:6px;
 }
 .kamiMenu{
   margin-top:clamp(44px,7vw,72px);
   display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#414A38;
   border:1px solid #414A38;
 }
-.kamiMenu div{background:var(--moss-deep);padding:30px clamp(20px,3vw,34px)}
+.kamiMenu div{background:var(--filer-blue-deep);padding:30px clamp(20px,3vw,34px)}
 .kamiMenu h3{font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.08em;line-height:1.7;margin-bottom:10px}
-.kamiMenu p{font-size:13.5px;color:#AFB4A5;line-height:1.95}
-.kamiMenu .yen{font-family:var(--serif);font-size:21px;letter-spacing:.05em;color:#DCD3B8;display:block;margin-top:14px}
+.kamiMenu p{font-size:13.5px;color:#CFD3C9;line-height:1.95}
+.kamiMenu .yen{font-family:var(--serif);font-size:21px;letter-spacing:.05em;color:#EBE5D4;display:block;margin-top:14px}
 @media(max-width:700px){.kamiMenu{grid-template-columns:1fr}}
 
 /* ---------- short ---------- */
