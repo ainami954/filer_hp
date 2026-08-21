@@ -40,7 +40,8 @@ header{
   display:flex;align-items:center;justify-content:space-between;gap:24px;
 }
 .mark{display:block;width:83.2px;flex:none;text-decoration:none}
-.mark img{width:100%;height:auto}
+.mark img{width:100%;height:auto;transition:filter .3s ease}
+.mark:hover img,.mark:focus-visible img{filter:drop-shadow(0 0 8px var(--filer-blue))}
 nav{display:flex;gap:26px;font-size:12.5px;letter-spacing:.14em;color:var(--ink-soft)}
 nav a{text-decoration:none;padding-bottom:2px;border-bottom:1px solid transparent;transition:border-color .25s,color .25s}
 nav a:hover,nav a:focus-visible{color:var(--filer-blue);border-color:var(--filer-blue)}
