@@ -182,7 +182,7 @@ h2{
 .stylist .role{font-size:11px;letter-spacing:.26em;color:var(--walnut);margin-bottom:22px}
 
 /* ---------- access / cta ---------- */
-.access{background:var(--moss-deep);color:var(--paper)}
+.access{background:var(--filer-blue-figma);color:var(--paper)}
 .access h2{margin-bottom:34px}
 .access .eyebrow{color:#B9AE8E}
 .access .eyebrow::before{background:#B9AE8E}
@@ -201,14 +201,15 @@ h2{
 .btn.primary{background:#DCD3B8;color:var(--moss-deep)}
 .btn.primary:hover,.btn.primary:focus-visible{opacity:.82}
 .btn.ghost{border:1px solid #6C7660;color:#C6C7BB}
-.btn.ghost:hover,.btn.ghost:focus-visible{background:#39412F;color:var(--paper)}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:var(--filer-blue-figma);color:var(--paper)}
 .ctaNote{font-size:11.5px;color:#8F958A;letter-spacing:.1em;line-height:1.9;margin-top:20px}
 .ctaNote a{color:#C6C7BB}
 
 /* ---------- footer ---------- */
-footer{padding:60px 0 46px;border-top:1px solid var(--line)}
+footer{padding:24px 0 46px;border-top:1px solid var(--line)}
 .fRow{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
-.fMark{font-family:var(--disp);font-size:22px;letter-spacing:.4em;text-indent:.4em}
+.fMark{width:120px}
+.fMark img{width:100%;height:auto}
 .fRow p{font-size:11.5px;color:var(--ink-soft);letter-spacing:.12em}
 .footerAddress{margin-top:10px}
 .mockNote{
