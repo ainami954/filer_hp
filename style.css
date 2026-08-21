@@ -6,7 +6,7 @@
   --moss:#5E6B4E;
   --moss-deep:#2C3325;
   --filer-blue:#73B6C3;
-  --filer-blue-deep:#4A757D;
+  --filer-blue-figma:#2D5962;
   --walnut:#7B5E44;
   --line:#C9C2AE;
   --serif:"Shippori Mincho",serif;
@@ -124,7 +124,7 @@ h2{
 .ph.sq{aspect-ratio:1/1}
 
 /* ---------- signature: 髪質改善 ---------- */
-.kami{background:var(--filer-blue-deep);color:#F2F1EB}
+.kami{background:var(--filer-blue-figma);color:#F2F1EB}
 .kami .eyebrow{color:#D5CFC0}
 .kami .eyebrow::before{background:#D5CFC0}
 .kami .lead{color:#DDDED6}
@@ -140,10 +140,10 @@ h2{
 }
 .kamiMenu{
   margin-top:clamp(44px,7vw,72px);
-  display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#414A38;
-  border:1px solid #414A38;
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#D5CFC0;
+  border:1px solid #D5CFC0;
 }
-.kamiMenu div{background:var(--filer-blue-deep);padding:30px clamp(20px,3vw,34px)}
+.kamiMenu div{background:var(--filer-blue-figma);padding:30px clamp(20px,3vw,34px)}
 .kamiMenu h3{font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.08em;line-height:1.7;margin-bottom:10px}
 .kamiMenu p{font-size:13.5px;color:#CFD3C9;line-height:1.95}
 .kamiMenu .yen{font-family:var(--serif);font-size:21px;letter-spacing:.05em;color:#EBE5D4;display:block;margin-top:14px}
