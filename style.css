@@ -94,6 +94,7 @@ h2{
 @media(max-width:660px){
   .heroGrid{flex-direction:column;align-items:flex-start;gap:34px}
   .heroMeta{padding-top:0}
+  .tate{align-self:center;height:max-content;padding:clamp(20px,6vw,28px) clamp(18px,5vw,26px);font-size:clamp(30px,8vw,38px);white-space:nowrap}
 }
 
 /* ---------- facts strip ---------- */
